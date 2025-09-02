@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PASSWORD VİEW
+    </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="input-box">
+        <input type="password" placeholder="password" id="password">
+        <img src="foto/eye.jpg" id="eyeicon">
+    </div>
+    <script>
+        let eyeicon=document.getElementById("eyeicon");
+        let password=document.getElementById("password");
+
+        eyeicon.onclick=function(){
+            if(password.type=="password"){
+                password.type="text";
+                eyeicon.scr="foto/KP-Sketchy-Eye-2.gif"
+            }
+            else{
+                password.type="password";
+                eyeicon.src="foto/eye.jpg"
+            }
+        }
+
+    </script>
+</body>
+</html>
